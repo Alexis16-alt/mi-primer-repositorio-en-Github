@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <header>
+        <h1>
+            contacto
+        </h1>
+    </header>
+    <nav>
+        <li><a href="index.html">inicio</a></li>
+        <li><a href="nosotros.html">nosotros</a></li>
+        <li><a href="contacto.html">contacto</a></li>
+        <li><a href="tours.html">tours</a></li>
+    </nav>
+    <h2>
+        contacto
+    </h2>
+    <form action="#">
+        <label for="Nombre">
+            Nombre
+        </label>
+        <input type="text" placeholder="Escribe tu nombre" required>
+        <br>
+        <br>
+        <label for="email">
+            correo
+        </label>
+        <input type="email" placeholder="Escribe tu correo" required>
+        <br>
+        <br>
+        <label for="Telefono">
+            Telefono
+        </label>
+        <input type="tel" placeholder="0000-0000" required>
+        <br>
+        <br>
+        <div>
+            <textarea name="comentario" id="comentario" placeholder="ingresa tu comentario" rows="8" cols="25" required>
+            </textarea>
+        </div>
+        <br>
+        <br>
+        <dialog id="confirmacion">
+            <p>
+                Tu formulario ha sido enviado.
+            </p>
+            <button onclick="confirmacion.close()">
+                cerrar
+            </button>
+        </dialog>
+            <button onclick="confirmacion.showModal()">
+                Enviar formulario
+            </button>
+    </form>
+</body>
+</html>
